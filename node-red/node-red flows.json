@@ -1,0 +1,641 @@
+[
+    {
+        "id": "f398f54574e31e70",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "69795ed4234d6986",
+        "type": "ui_tab",
+        "name": "Soortenrijkdom grafiek",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "7a64b853f67fd877",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-light",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#0094CE",
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#fafafa",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#1bbfff",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#0094ce",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "0ad1aa5e81e6feb1",
+        "type": "ui_group",
+        "name": "Biodiversiteit dashboard",
+        "tab": "69795ed4234d6986",
+        "order": 1,
+        "disp": true,
+        "width": "27",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "c570c5916dbb4a3e",
+        "type": "ui_tab",
+        "name": "Biodiversiteit dashboard",
+        "icon": "Biodiversiteit dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "0bf185eb07c57177",
+        "type": "ui_tab",
+        "name": "Biodiversiteit dashboard",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "030a631d8cc6c3b0",
+        "type": "ui_group",
+        "name": "Soortenrijkdom grafiek",
+        "tab": "0bf185eb07c57177",
+        "order": 1,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "f480acee09f9b877",
+        "type": "ui_group",
+        "name": "Default",
+        "tab": "c570c5916dbb4a3e",
+        "order": 1,
+        "disp": true,
+        "width": "14",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "14876b1a8c27723f",
+        "type": "ui_group",
+        "name": "Default",
+        "tab": "c570c5916dbb4a3e",
+        "order": 2,
+        "disp": true,
+        "width": "14",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "e4d3a47776d4a500",
+        "type": "ui_group",
+        "name": "Default",
+        "tab": "0bf185eb07c57177",
+        "order": 2,
+        "disp": true,
+        "width": "12",
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "9f6bb9178d6df143",
+        "type": "file in",
+        "z": "f398f54574e31e70",
+        "name": "waarnemingen_biodiversiteit.csv\"",
+        "filename": "C:\\Users\\diazv\\OneDrive - Thomas More\\scripting\\BeesLuxemburg\\data\\csv\\waarnemingen_biodiversiteit.csv",
+        "filenameType": "str",
+        "format": "utf8",
+        "chunk": false,
+        "sendError": false,
+        "encoding": "none",
+        "allProps": false,
+        "x": 480,
+        "y": 500,
+        "wires": [
+            [
+                "1ad4736a893e09e8"
+            ]
+        ]
+    },
+    {
+        "id": "1ad4736a893e09e8",
+        "type": "csv",
+        "z": "f398f54574e31e70",
+        "name": "",
+        "spec": "rfc",
+        "sep": ",",
+        "hdrin": true,
+        "hdrout": "none",
+        "multi": "mult",
+        "ret": "\\r\\n",
+        "temp": "",
+        "skip": "0",
+        "strings": true,
+        "include_empty_strings": "",
+        "include_null_values": "",
+        "x": 730,
+        "y": 500,
+        "wires": [
+            [
+                "0d91e97adac596ed"
+            ]
+        ]
+    },
+    {
+        "id": "0d91e97adac596ed",
+        "type": "function",
+        "z": "f398f54574e31e70",
+        "name": "function 1",
+        "func": "let perDag = {};\n\n// Tel per dag alles op\nmsg.payload.forEach(item => {\n    if (!perDag[item.datum]) perDag[item.datum] = 0;\n    perDag[item.datum] += Number(item.max) || 0;\n});\n\n// Zet om naar aparte arrays \nlet labels = Object.keys(perDag).sort();\nlet data = labels.map(datum => perDag[datum]);\n\nmsg.payload = [\n    {\n        series: [\"Aantal per dag\"],\n        data: [data],\n        labels: labels\n    }\n];\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 880,
+        "y": 500,
+        "wires": [
+            [
+                "ebb55b9db632a808"
+            ]
+        ]
+    },
+    {
+        "id": "396dcb8ca2cb7c28",
+        "type": "inject",
+        "z": "f398f54574e31e70",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 240,
+        "y": 500,
+        "wires": [
+            [
+                "9f6bb9178d6df143"
+            ]
+        ]
+    },
+    {
+        "id": "ebb55b9db632a808",
+        "type": "ui_chart",
+        "z": "f398f54574e31e70",
+        "name": "",
+        "group": "0ad1aa5e81e6feb1",
+        "order": 0,
+        "width": "27",
+        "height": "4",
+        "label": "Aantal waarnemingen per dag",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": 1,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 1090,
+        "y": 540,
+        "wires": [
+            [
+                "4c24e1a1c517f2f5"
+            ]
+        ]
+    },
+    {
+        "id": "4c24e1a1c517f2f5",
+        "type": "debug",
+        "z": "f398f54574e31e70",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1300,
+        "y": 500,
+        "wires": []
+    },
+    {
+        "id": "6089bf2ec8d8f451",
+        "type": "inject",
+        "z": "f398f54574e31e70",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 220,
+        "y": 720,
+        "wires": [
+            [
+                "356d49bed9fd1d32"
+            ]
+        ]
+    },
+    {
+        "id": "9972b2c128aca6f6",
+        "type": "inject",
+        "z": "f398f54574e31e70",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "str",
+        "x": 210,
+        "y": 840,
+        "wires": [
+            [
+                "4ebfc6d25b00ed1b"
+            ]
+        ]
+    },
+    {
+        "id": "356d49bed9fd1d32",
+        "type": "file in",
+        "z": "f398f54574e31e70",
+        "name": "waarnemingen_per_soort_biodiversiteit.csv",
+        "filename": "C:\\Users\\diazv\\OneDrive - Thomas More\\scripting\\BeesLuxemburg\\data\\csv\\waarnemingen_per_soort_biodiversiteit.csv",
+        "filenameType": "str",
+        "format": "utf8",
+        "chunk": false,
+        "sendError": false,
+        "encoding": "none",
+        "allProps": false,
+        "x": 490,
+        "y": 720,
+        "wires": [
+            [
+                "6f19c796298a9749"
+            ]
+        ]
+    },
+    {
+        "id": "4ebfc6d25b00ed1b",
+        "type": "file in",
+        "z": "f398f54574e31e70",
+        "name": "zeer_zeldzame_waarnemingen_biodiveriteit.csv\".csv\"",
+        "filename": "C:\\Users\\diazv\\OneDrive - Thomas More\\scripting\\BeesLuxemburg\\data\\csv\\zeer_zeldzame_waarnemingen_biodiveriteit.csv",
+        "filenameType": "str",
+        "format": "utf8",
+        "chunk": false,
+        "sendError": false,
+        "encoding": "none",
+        "allProps": false,
+        "x": 560,
+        "y": 820,
+        "wires": [
+            [
+                "de1f6c5dd5cd3852"
+            ]
+        ]
+    },
+    {
+        "id": "6f19c796298a9749",
+        "type": "csv",
+        "z": "f398f54574e31e70",
+        "name": "",
+        "spec": "rfc",
+        "sep": ",",
+        "hdrin": true,
+        "hdrout": "none",
+        "multi": "mult",
+        "ret": "\\r\\n",
+        "temp": "",
+        "skip": "0",
+        "strings": true,
+        "include_empty_strings": "",
+        "include_null_values": "",
+        "x": 730,
+        "y": 720,
+        "wires": [
+            [
+                "fd036d9c2b16f0c1"
+            ]
+        ]
+    },
+    {
+        "id": "de1f6c5dd5cd3852",
+        "type": "csv",
+        "z": "f398f54574e31e70",
+        "name": "",
+        "spec": "rfc",
+        "sep": ",",
+        "hdrin": true,
+        "hdrout": "none",
+        "multi": "mult",
+        "ret": "\\r\\n",
+        "temp": "",
+        "skip": "0",
+        "strings": true,
+        "include_empty_strings": "",
+        "include_null_values": "",
+        "x": 930,
+        "y": 840,
+        "wires": [
+            [
+                "9e3311bcc2f41ea0"
+            ]
+        ]
+    },
+    {
+        "id": "fd036d9c2b16f0c1",
+        "type": "function",
+        "z": "f398f54574e31e70",
+        "name": "function 3",
+        "func": "// Maak een array \nlet rows = msg.payload.map(item => ({\n    soort: item.soort,\n    totaal: Number(item.totaal_waarnemingen) || 0\n}));\n\n// Sorteer desc op totaal\nrows.sort((a, b) => b.totaal - a.totaal);\n\n// Pak de top 10 (of meer/minder)\nrows = rows.slice(0, 10);\n\nlet labels = rows.map(r => r.soort);\nlet data = rows.map(r => r.totaal);\n\nmsg.payload = [\n    {\n        series: [\"Top 10 waarnemingen per soort\"],\n        data: [data],\n        labels: labels\n    }\n];\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 880,
+        "y": 740,
+        "wires": [
+            [
+                "bb5ca6d5c3452d82"
+            ]
+        ]
+    },
+    {
+        "id": "9e3311bcc2f41ea0",
+        "type": "function",
+        "z": "f398f54574e31e70",
+        "name": "function 4",
+        "func": "// lijst van datums\nlet allDates = [];\nfor(let d=new Date(\"2025-05-01\"); d<=new Date(\"2025-05-31\"); d.setDate(d.getDate()+1)){\n    allDates.push(d.toISOString().slice(0,10));\n}\n\n// Tel waarnemingen per datum\nlet perDatum = {};\nmsg.payload.forEach(item => {\n    let datum = item.Datum || item.datum;\n    if (!perDatum[datum]) perDatum[datum] = 0;\n    perDatum[datum] += 1;\n});\n\nlet labels = allDates;\nlet data = labels.map(datum => perDatum[datum] || 0);\n\nmsg.payload = [\n    {\n        series: [\"Aantal zeldzame waarnemingen per dag\"],\n        data: [data],\n        labels: labels\n    }\n];\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1060,
+        "y": 840,
+        "wires": [
+            [
+                "94a3f4bb3b73cc8a"
+            ]
+        ]
+    },
+    {
+        "id": "bb5ca6d5c3452d82",
+        "type": "ui_chart",
+        "z": "f398f54574e31e70",
+        "name": "",
+        "group": "0ad1aa5e81e6feb1",
+        "order": 0,
+        "width": "27",
+        "height": "4",
+        "label": "Top 10 meest gewaarnomen soorten per seizoen.",
+        "chartType": "bar",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": 1,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 1150,
+        "y": 680,
+        "wires": [
+            [
+                "63745bcf36358e0b"
+            ]
+        ]
+    },
+    {
+        "id": "94a3f4bb3b73cc8a",
+        "type": "ui_chart",
+        "z": "f398f54574e31e70",
+        "name": "",
+        "group": "0ad1aa5e81e6feb1",
+        "order": 0,
+        "width": "27",
+        "height": "4",
+        "label": "Zeer zeldzame waarnemingen per dag",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": 1,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 1330,
+        "y": 840,
+        "wires": [
+            [
+                "33eafaf7946bb684"
+            ]
+        ]
+    },
+    {
+        "id": "63745bcf36358e0b",
+        "type": "debug",
+        "z": "f398f54574e31e70",
+        "name": "debug 3",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1420,
+        "y": 740,
+        "wires": []
+    },
+    {
+        "id": "33eafaf7946bb684",
+        "type": "debug",
+        "z": "f398f54574e31e70",
+        "name": "debug 4",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1140,
+        "y": 940,
+        "wires": []
+    }
+]
